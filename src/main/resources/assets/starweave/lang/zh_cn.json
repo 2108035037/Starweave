@@ -1,0 +1,15 @@
+{
+  "item.starweave.codex": "符文书",
+  "item.starweave.elixir": "星露药剂",
+  "key.categories.starweave": "星脉",
+  "key.starweave.book": "打开符文书",
+  "key.starweave.cast": "咒语轮盘",
+  "key.starweave.forms": "化身轮盘",
+  "biome.starweave.cloud_garden": "云上花园",
+  "dimension.starweave.tide": "灵潮星",
+  "key.starweave.locks": "收拢或分散灵发（按住 Shift 逐束调节）",
+  "key.starweave.grab": "牵住生物",
+  "key.starweave.throw": "甩出全部生物",
+  "key.starweave.block": "抓取或放下方块",
+  "key.starweave.release": "松开全部"
+}

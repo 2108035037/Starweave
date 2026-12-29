@@ -1,0 +1,11 @@
+{
+  "type": "starweave:tide",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "starweave:cloud_shelves",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "starweave:cloud_garden"
+    }
+  }
+}

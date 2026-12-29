@@ -1,0 +1,57 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.65,
+  "downfall": 0.35,
+  "effects": {
+    "fog_color": 14262509,
+    "sky_color": 9334749,
+    "foliage_color": 11898076,
+    "grass_color": 7590092,
+    "water_color": 3197920,
+    "water_fog_color": 5055107,
+    "particle": {
+      "options": {
+        "type": "minecraft:cherry_leaves"
+      },
+      "probability": 0.0017
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:patch_tall_grass_2",
+      "minecraft:patch_grass_plain",
+      "minecraft:flower_cherry",
+      "minecraft:trees_cherry"
+    ],
+    []
+  ],
+  "spawn_costs": {},
+  "spawners": {
+    "creature": [
+      {
+        "type": "minecraft:rabbit",
+        "weight": 5,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "minecraft:sheep",
+        "weight": 6,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item.starweave.codex": "Rune Codex",
+  "item.starweave.elixir": "Stardew Elixir",
+  "key.categories.starweave": "Starweave",
+  "key.starweave.book": "Open Codex",
+  "key.starweave.cast": "Spell Wheel",
+  "key.starweave.forms": "Vessel Wheel",
+  "biome.starweave.cloud_garden": "Cloud Garden",
+  "dimension.starweave.tide": "Tide",
+  "key.starweave.locks": "Merge / split hair (Shift to cycle)",
+  "key.starweave.grab": "Grab a mob",
+  "key.starweave.throw": "Throw held mobs",
+  "key.starweave.block": "Move block / place",
+  "key.starweave.release": "Release all"
+}

@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="starweave"
+version="0.2.0"
+displayName="星脉 · Starweave"
+authors="Starweave Project"
+description='''在空白的书页中拼出符文。十二道咒语、星际修行、星辉体和动物容器。
+Java 版 1.21.1 单人测试版。'''
+
+[[dependencies.starweave]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.269,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.starweave]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
